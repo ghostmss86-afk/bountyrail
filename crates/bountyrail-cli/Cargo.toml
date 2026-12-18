@@ -1,0 +1,16 @@
+[package]
+name = "bountyrail-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CLI for BountyRail escrow demos"
+
+[[bin]]
+name = "bountyrail"
+path = "src/main.rs"
+
+[dependencies]
+bountyrail-core = { workspace = true }
+clap = { workspace = true }
+serde_json = { workspace = true }
+hex = { workspace = true }
